@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Qu-haku
+Copyright (c) 2026 makefun-diff-speed contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+solve.js is an original implementation of the documented makefun-diff 1.0.0
+rule. The make.fun reference is MIT and derives from jsdiff 9.0.0
+(BSD-3-Clause, Copyright (c) 2009-2015, Kevin Decker). The supplied main.ts
+driver is from the MIT-licensed make.fun house entry, Copyright (c) 2026 make.fun.
